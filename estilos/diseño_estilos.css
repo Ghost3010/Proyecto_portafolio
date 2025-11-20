@@ -15,3 +15,10 @@ p {
     margin: 10px; 
     line-height: 1.6; 
 }
+
+ul {
+    background-color: #99f78d; 
+    border-radius: 10px; 
+    padding: 15px; 
+    margin: 20px 0;
+}
